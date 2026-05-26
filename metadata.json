@@ -1,0 +1,6 @@
+{
+  "name": "Google Sheets & AppScript Live Dashboard",
+  "description": "A highly responsive, real-time ticket dashboard synced with Google Sheets via AppScript webhooks, featuring interactive charts, mobile touch-friendly date-range filtering, dark mode, CSV/PDF exporting, secure simple authentication, and live push notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
